@@ -1,0 +1,5 @@
+playwright>=1.40
+pillow>=10
+reportlab>=4
+beautifulsoup4>=4.12
+markdownify>=0.12

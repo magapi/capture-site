@@ -1,0 +1,9 @@
+<!doctype html><html><head><title>Home</title><style>body{font-family:sans-serif;margin:0}section{min-height:900px;padding:40px}
+.reveal{opacity:0;transition:opacity .5s}.reveal.in{opacity:1}</style></head><body>
+<nav>Menu | <a href="/pricing.html">Pricing</a></nav><main>
+<section><h1>Welcome to the test site</h1><p>This first section is always visible and talks about construction cash-flow tools for small companies.</p></section>
+<section class="reveal"><h2>Hidden until scrolled</h2><p>This paragraph only appears when you scroll down. A plain headless print-to-pdf would miss it entirely, which is the bug this tool fixes.</p></section>
+<section class="reveal"><h2>Second reveal</h2><p>Another block of text revealed by an IntersectionObserver, long enough to count as real content for the emptiness check.</p></section>
+</main><footer>footer</footer>
+<script>const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.3});
+document.querySelectorAll('.reveal').forEach(el=>o.observe(el));</script></body></html>

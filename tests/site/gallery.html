@@ -1,0 +1,20 @@
+<!doctype html><html><head><title>Gallery: l'atelier "test"</title><style>
+.band{min-height:320px;background:url(/media/bg-section.png) center/cover;color:#fff;padding:20px}
+</style></head><body>
+<header><span>SITE LOGO TEXT</span><nav>Menu <a href="/">Home</a></nav></header>
+<main><h1>Gallery page</h1>
+<p>This page mixes text, images and videos so that the capture can prove it keeps each image next to its own text.</p>
+<img src="/media/hero.png" alt="Hero alt text" width="800" height="400">
+<p>Text between the hero and the team photo: this sentence must stay between the two images in the Markdown.</p>
+<picture><source srcset="/media/team.jpg 600w" type="image/jpeg"><img src="/media/team.jpg" alt="Team photo"></picture>
+<img data-src="/media/hero.png" alt="Lazy hero again" width="800" height="400">
+<img src="/media/icon.png" alt="tiny icon" width="32" height="32">
+<div class="band"><h2>Text over a CSS background</h2></div>
+<iframe data-src="https://www.youtube.com/embed/abc123XYZ_-" width="560" height="315"></iframe>
+<video src="/media/clip.mp4" controls></video>
+<video id="s" controls></video>
+<p>Last paragraph after the videos.</p></main>
+<footer>footer text</footer>
+<script>fetch('/stream/master.m3u8').catch(()=>{});
+document.getElementById('s').src='blob:http://127.0.0.1:8765/fake';</script>
+</body></html>
